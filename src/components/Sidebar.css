@@ -1,0 +1,157 @@
+/* Desktop Sidebar */
+.sidebar-desktop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100vh;
+  width: 250px;
+  background-color: rgb(10, 102, 56);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  padding: 1rem;
+  transition: width 0.3s;
+  z-index: 20;
+}
+.sidebar-desktop.collapsed {
+  width: 80px;
+}
+
+.sidebar-top {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  margin-bottom: 2rem;
+}
+.menu-btn {
+  position: absolute;
+  left: 0;
+  font-size: 1.5rem;
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+.logo {
+  font-size: 1.25rem;
+  font-weight: bold;
+}
+
+.sidebar-links {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.sidebar-link {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  text-decoration: none;
+  color: #ffffff;
+  padding: 0.5rem;
+  border-radius: 0.25rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.sidebar-link:hover {
+  background-color: rgb(186, 241, 214);
+  color: black;
+}
+.sidebar-link.active {
+  background-color: rgb(186, 241, 214);
+  color: black;
+}
+.icon {
+  font-size: 1.25rem;
+}
+
+/* Mobile Sidebar */
+.mobile-menu-icon {
+  display: none;
+}
+.mobile-menu-icon button {
+  font-size: 1.5rem;
+  background: none;
+  border: none;
+  color: rgb(247, 250, 248);
+  cursor: pointer;
+}
+
+.mobile-sidebar {
+  position: fixed;
+  top: 0;
+  left: -250px;
+  width: 250px;
+  height: 100vh;
+  background-color: rgb(10, 102, 56);
+  color: rgb(245, 239, 239);
+  padding-top: 60px; /* navbar height space */
+  padding-left: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  transition: left 0.3s ease;
+  z-index: 100;
+}
+.mobile-sidebar.open {
+  left: 0;
+}
+.mobile-links {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0,0,0,0.5);
+  z-index: 90;
+}
+
+/* Mobile styles */
+@media (max-width: 768px) {
+  .sidebar-desktop {
+    display: none;
+  }
+  .mobile-menu-icon {
+    display: block;
+    position: fixed;
+    top: 10px;
+    left: 10px;
+    z-index: 110;
+  }
+}
+/* logo */
+/* Mobile header (menu + logo) */
+.mobile-header {
+  display: none;
+}
+
+/* Mobile styles */
+@media (max-width: 768px) {
+  .mobile-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    position: fixed;
+    top: 12px;
+    left: 12px;
+    z-index: 120;
+  }
+
+  .mobile-menu-btn {
+    font-size: 1.6rem;
+    background: none;
+    border: none;
+    color: #ffffff;
+    cursor: pointer;
+  }
+
+  .mobile-logo {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #ffffff;
+    white-space: nowrap;
+  }
+}

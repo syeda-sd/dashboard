@@ -1,0 +1,143 @@
+/* ===== Calendar Page Container ===== */
+.calendar-page {
+  padding: 20px;
+  min-height: calc(100vh - 70px);
+  font-family: 'Inter', sans-serif;
+}
+
+/* Page Title */
+.calendar-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #111827;
+}
+
+/* Calendar + Events Container */
+.calendar-container {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+/* ===== Calendar Base ===== */
+.react-calendar {
+  background-color: rgb(224, 241, 233);
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+  padding: 10px;
+  width: 350px;
+  max-width: 100%;
+}
+
+/* Navigation Buttons */
+.react-calendar__navigation button {
+  color: rgb(10, 102, 56);
+  font-weight: 600;
+}
+
+/* Calendar Tiles */
+.react-calendar__tile {
+  height: 60px;
+  max-width: 100%;
+  text-align: center;
+  line-height: 1.5rem;
+  font-weight: 500;
+  border-radius: 8px;
+  transition: background 0.2s;
+}
+
+/* Current Day Highlight */
+.react-calendar__tile--now {
+  background: rgb(221, 236, 229);
+  color: rgb(10, 102, 56);
+}
+
+/* Days with Events */
+.react-calendar__tile.has-event {
+  background: rgb(10, 102, 56);
+  color: white;
+  font-weight: 600;
+}
+
+/* ===== Events List Card ===== */
+.events-list {
+  flex: 1;
+  background-color: rgb(215, 238, 226);
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+  min-width: 250px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Events List Title */
+.events-list h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+/* Event Items */
+.events-list ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 10px 0;
+}
+
+.events-list li {
+  padding: 8px 12px;
+  margin-bottom: 8px;
+  border-radius: 8px;
+  background-color: rgb(226, 245, 235);
+  font-weight: 500;
+}
+
+/* No Events Text */
+.events-list p {
+  color: #6b7280;
+  font-size: 0.9rem;
+}
+
+/* ===== Add Event Input ===== */
+.add-event {
+  display: flex;
+  gap: 8px;
+  margin-top: auto; /* push to bottom of card */
+}
+
+.add-event input {
+  flex: 1;
+  padding: 8px 12px;
+  border-radius: 9999px;
+  border: 1px solid #d1d5db;
+  outline: none;
+}
+
+.add-event button {
+  padding: 8px 14px;
+  background-color: rgb(10, 102, 56);
+  color: white;
+  border: none;
+  border-radius: 9999px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.2s;
+}
+
+.add-event button:hover {
+  background-color: rgb(5, 104, 54);
+}
+
+/* ===== MOBILE RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .calendar-container {
+    flex-direction: column;
+  }
+
+  .react-calendar,
+  .events-list {
+    width: 100%;
+  }
+}

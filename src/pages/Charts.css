@@ -1,0 +1,55 @@
+/* Charts Page Container */
+.charts-page {
+  padding: 20px;
+  background-color: #f9fafb;
+  min-height: calc(100vh - 70px); /* Navbar height adjust */
+}
+
+/* Page Title */
+.charts-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #111827;
+}
+
+/* Charts Grid (Desktop 2x2) */
+.charts-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  width: 100%;
+  box-sizing: border-box; /* Prevent horizontal overflow */
+}
+
+/* Each Chart Card */
+.chart-card {
+  background-color: rgb(223, 240, 231);
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+  transition: transform 0.2s;
+}
+
+.chart-card:hover {
+  transform: translateY(-3px);
+}
+
+.chart-card h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #111827;
+}
+
+/* ===== MOBILE RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .charts-grid {
+    grid-template-columns: 1fr; /* Stack charts vertically */
+    gap: 15px;
+  }
+
+  .chart-card {
+    width: 95%; /* Full width cards */
+  }
+}

@@ -1,0 +1,166 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 1rem;
+  background-color: rgb(10, 102, 56);
+  border-bottom: 1px solid #e5e7eb;
+  position: fixed;
+  top: 0;
+  left: 250px;
+  right: 0;
+  height: 60px;
+  z-index: 30;
+  transition: left 0.3s;
+}
+.navbar.collapsed {
+  left: 80px;
+}
+
+/* Search bar */
+.search-bar {
+  display: flex;
+  align-items: center;
+  background-color: white;
+  padding: 0.25rem 0.5rem;
+  border-radius: 0.25rem;
+  border: 1px solid #d1d5db;
+  width: 300px;
+  transition: width 0.3s;
+  position: relative;
+  z-index: 90;
+}
+.search-bar.open {
+  width: 100%;
+}
+.search-bar input {
+  border: none;
+  outline: none;
+  margin-left: 0.5rem;
+  width: 100%;
+}
+.search-icon {
+  color: rgb(10, 102, 56);
+  cursor: pointer;
+}
+
+/* Right side icons */
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.icon {
+  font-size: 1.5rem;
+  color: rgb(255, 255, 255);
+  cursor: pointer;
+}
+.user-dropdown-wrapper {
+  position: relative;
+}
+.dropdown-menu {
+  position: absolute;
+  right: 0;
+  top: 2.5rem;
+  background-color: white;
+  border: 1px solid #d1d5db;
+  border-radius: 0.25rem;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  width: 150px;
+  z-index: 50;
+  overflow: hidden;
+}
+.slide-fade {
+  animation: slideFade 0.2s ease forwards;
+}
+@keyframes slideFade {
+  0% { opacity: 0; transform: translateY(-10px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+/* Mobile adjustments */
+@media (max-width: 768px) {
+  .navbar {
+    left: 0;
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  /* Smaller search bar */
+  .search-bar {
+    width: 120px;
+    margin-left: 130px;
+    
+  }
+  .search-bar.open {
+    width: calc(100% - 80px); /* leave space for bell + user icon */
+  }
+
+  .navbar-right {
+    gap: 0.5rem;
+    margin-right: 0.5rem;
+  }
+
+  .bell-icon, .user-icon {
+    font-size: 1.5rem;
+  }
+}
+/* User icon */
+.user-icon {
+  font-size: 1.8rem;
+  color: #feffff;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+
+/* Wrapper */
+.user-dropdown-wrapper {
+  position: relative;
+}
+
+/* Dropdown menu */
+.dropdown-menu {
+  position: absolute;
+  top: 45px;
+  right: 0;
+  background-color: #ffffff;
+  width: 180px;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+  z-index: 200;
+  animation: dropdownFade 0.25s ease;
+}
+
+/* Dropdown items */
+.dropdown-menu div {
+  padding: 12px 16px;
+  font-size: 14px;
+  color: #374151;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+/* Hover effect */
+.dropdown-menu div:hover {
+  background-color: rgb(219, 248, 234);
+}
+
+/* Logout special color */
+.dropdown-menu div:last-child {
+  color: #dc2626;
+  font-weight: 500;
+}
+
+/* Animation */
+@keyframes dropdownFade {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

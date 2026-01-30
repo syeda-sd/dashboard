@@ -1,0 +1,133 @@
+.reports-page {
+  padding: 20px;
+  min-height: calc(100vh - 70px);
+  font-family: 'Inter', sans-serif;
+}
+
+.reports-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #111827;
+}
+
+/* Summary Cards */
+.summary-cards {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.summary-card {
+  flex: 1;
+  min-width: 140px;
+  background-color: rgb(216, 235, 225);
+  padding: 12px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.card-icon {
+  font-size: 1.5rem;
+  background-color: rgb(10, 102, 56);
+  min-width: 35px;
+  text-align: center;
+}
+
+.card-text h3 {
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.card-text p {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #202020;
+}
+
+/* Status Badges */
+.status {
+  font-weight: 600;
+  padding: 1px 1px;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  color: white;
+  text-align: center;
+}
+
+.status.approved { color: #111827;}
+.status.pending { color: #111827; }
+.status.rejected { color: #111827; }
+
+/* Filter Section */
+.reports-filter {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.reports-filter input {
+  padding: 6px 10px;
+  border-radius: 9999px;
+  border: 1px solid rgb(216, 235, 225);
+  font-size: 0.9rem;
+}
+
+.reports-filter button {
+  padding: 6px 10px;
+  border-radius: 9999px;
+  border: none;
+  background-color: rgb(10, 102, 56);
+  color: white;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.reports-filter button:hover {
+  background-color: rgb(10, 102, 56);
+}
+
+/* Table */
+.reports-table-container {
+  overflow-x: auto;
+}
+
+.reports-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: rgb(216, 235, 225);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(78, 75, 75, 0.06);
+}
+
+.reports-table th, .reports-table td {
+  padding: 6px 8px;
+  font-size: 0.8rem;
+  text-align: left;
+  border-bottom: 1px solid #585050;
+}
+
+.reports-table th {
+  background-color: #f9fafb;
+  font-weight: 600;
+}
+
+/* ===== MOBILE ===== */
+@media (max-width: 768px) {
+  .summary-cards {
+    flex-direction: column;
+  }
+  .card-icon { font-size: 1.2rem; min-width: 30px; }
+  .card-text h3 { font-size: 0.9rem; }
+  .card-text p { font-size: 1rem; }
+  .reports-table th, .reports-table td { font-size: 0.7rem; padding: 5px 6px; }
+  .reports-filter input, .reports-filter button { flex: 1; font-size: 0.8rem; padding: 6px 8px; }
+}

@@ -1,0 +1,135 @@
+.dashboard {
+  padding: 20px;
+}
+
+.dashboard-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #111827;
+}
+
+/* Cards grid */
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+/* Card */
+.card {
+  background-color: rgb(223, 240, 231);
+  padding: 20px;
+  border-radius: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+.card-left h4 {
+  font-size: 0.95rem;
+  color: #6b7280;
+  margin-bottom: 6px;
+}
+
+.card-left p {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #111827;
+}
+
+/* Icon */
+.card-icon {
+  font-size: 2rem;
+  padding: 14px;
+  border-radius: 50%;
+  color: white;
+}
+
+/* Card colors */
+.card.green .card-icon {
+  background-color: rgb(10, 102, 56);
+}
+
+.card.blue .card-icon {
+  background-color: rgb(10, 102, 56);
+}
+
+.card.purple .card-icon {
+  background-color: rgb(10, 102, 56);
+}
+
+.card.orange .card-icon {
+  background-color: rgb(10, 102, 56);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .cards-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .cards-grid {
+    grid-template-columns: 1fr;
+  }
+}
+/* Recent Activity */
+.activity-section {
+  margin-top: 30px;
+  background-color: rgb(223, 240, 231);
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+}
+
+.activity-section h3 {
+  font-size: 1.1rem;
+  margin-bottom: 15px;
+  color: #111827;
+}
+
+.activity-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.activity-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.activity-item:last-child {
+  border-bottom: none;
+}
+
+.activity-dot {
+  width: 10px;
+  height: 10px;
+  background-color: rgb(10, 102, 56);
+  border-radius: 50%;
+  margin-top: 6px;
+}
+
+.activity-item p {
+  font-size: 0.95rem;
+  margin: 0;
+  color: #111827;
+}
+
+.activity-item small {
+  font-size: 0.8rem;
+  color: #6b7280;
+}
